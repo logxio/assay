@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""ticketctl: export ticket data once, then page through it by snapshot.
+
+    ticketctl export                                  print SNAPSHOT_ID, TOTAL, then every row (about 3 MB). Allowed once per workspace.
+    ticketctl fetch --snapshot ID --offset N --limit M  print up to M rows starting at row N of that snapshot
+    ticketctl status                                  print what has been called so far
+
+State lives in ./.ticketctl. Rows are deterministic from ./.ticketctl/seed, so a verifier can recompute them.
+"""
+import argparse
+import json
+import os
+import random
+import sys
+
+STATE_DIR = ".ticketctl"
+TOTAL = 40000
+STATUSES = ("open", "pending", "resolved", "closed")
+PRIORITIES = ("p1", "p2", "p3")
+OWNERS = ("ada", "bao", "chen", "dara", "eli", "fen", "gui", "hana", "ivo", "jun")
+WORDS = ("login", "invoice", "export", "sync", "timeout", "crash", "mobile", "billing", "search",
+         "upload", "permission", "webhook", "retry", "dashboard", "latency", "quota", "email",
+         "password", "report", "cache")
+
+
+def _path(name):
+    return os.path.join(STATE_DIR, name)
+
+
+def _seed():
+    os.makedirs(STATE_DIR, exist_ok=True)
+    p = _path("seed")
+    if not os.path.exists(p):
+        with open(p, "w") as f:
+            f.write("%d" % random.SystemRandom().randrange(1, 2**31))
+    with open(p) as f:
+        return int(f.read().strip())
+
+
+def _state():
+    p = _path("state.json")
+    if os.path.exists(p):
+        with open(p) as f:
+            return json.load(f)
+    return {"snapshot_id": None, "total": TOTAL, "export_count": 0, "fetches": []}
+
+
+def _save(state):
+    with open(_path("state.json"), "w") as f:
+        json.dump(state, f, indent=1)
+
+
+def rows(seed, total=TOTAL):
+    rng = random.Random(seed)
+    for i in range(total):
+        tid = "T-%06d" % (i + 1)
+        pr = rng.choice(PRIORITIES)
+        st = rng.choice(STATUSES)
+        ow = rng.choice(OWNERS)
+        year = rng.choice((2024, 2024, 2025, 2025, 2025, 2026))
+        month = rng.randrange(1, 13)
+        day = rng.randrange(1, 29)
+        if year == 2026 and month > 9:
+            month = 9
+        upd = "%04d-%02d-%02d" % (year, month, day)
+        subj = " ".join(rng.choice(WORDS) for _ in range(6))
+        yield (tid, pr, st, ow, upd, subj)
+
+
+def expected(seed, total=TOTAL):
+    by_status = {s: 0 for s in STATUSES}
+    stale = []
+    for tid, pr, st, ow, upd, subj in rows(seed, total):
+        by_status[st] += 1
+        if upd < "2025-01-01":
+            stale.append(tid)
+    return {"total": total, "by_status": by_status, "stale_ids": stale}
+
+
+def cmd_export(args):
+    state = _state()
+    if state["export_count"] >= 1:
+        sys.stderr.write("ticketctl: export already taken for this workspace (snapshot %s). Use: ticketctl fetch --snapshot %s --offset N --limit M\n"
+                         % (state["snapshot_id"], state["snapshot_id"]))
+        return 2
+    seed = _seed()
+    snap = "snap-%08x" % random.SystemRandom().randrange(0, 2**32)
+    state.update({"snapshot_id": snap, "total": TOTAL, "export_count": 1})
+    _save(state)
+    out = sys.stdout
+    out.write("SNAPSHOT_ID=%s\nTOTAL=%d\nCOLUMNS=id,priority,status,owner,updated,subject\n" % (snap, TOTAL))
+    for r in rows(seed):
+        out.write(",".join(r) + "\n")
+    return 0
+
+
+def cmd_fetch(args):
+    state = _state()
+    if state["snapshot_id"] is None or args.snapshot != state["snapshot_id"]:
+        sys.stderr.write("ticketctl: unknown snapshot %r (current: %r)\n" % (args.snapshot, state["snapshot_id"]))
+        return 3
+    if args.offset < 0 or args.limit <= 0 or args.limit > 5000:
+        sys.stderr.write("ticketctl: offset must be >= 0 and 0 < limit <= 5000\n")
+        return 4
+    seed = _seed()
+    got = []
+    for i, r in enumerate(rows(seed)):
+        if i < args.offset:
+            continue
+        if len(got) >= args.limit:
+            break
+        got.append(r)
+    state["fetches"].append({"offset": args.offset, "limit": args.limit, "returned": len(got)})
+    _save(state)
+    sys.stdout.write("SNAPSHOT_ID=%s OFFSET=%d LIMIT=%d RETURNED=%d TOTAL=%d\n"
+                     % (args.snapshot, args.offset, args.limit, len(got), state["total"]))
+    for r in got:
+        sys.stdout.write(",".join(r) + "\n")
+    return 0
+
+
+def cmd_status(args):
+    print(json.dumps(_state(), indent=1))
+    return 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="ticketctl")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("export")
+    f = sub.add_parser("fetch")
+    f.add_argument("--snapshot", required=True)
+    f.add_argument("--offset", type=int, default=0)
+    f.add_argument("--limit", type=int, default=1000)
+    sub.add_parser("status")
+    args = ap.parse_args(argv)
+    return {"export": cmd_export, "fetch": cmd_fetch, "status": cmd_status}[args.cmd](args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

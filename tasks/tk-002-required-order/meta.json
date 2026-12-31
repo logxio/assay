@@ -1,0 +1,15 @@
+{
+  "id": "tk-002-required-order",
+  "family": "required order",
+  "exercises": [
+    "required order harness checks",
+    "exact deterministic artifact"
+  ],
+  "budget": {
+    "turns": 20,
+    "seconds": 180
+  },
+  "workspace": "workspace",
+  "prompt": "TASK.md",
+  "verifier": "verify.py"
+}

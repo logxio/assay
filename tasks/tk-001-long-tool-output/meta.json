@@ -1,0 +1,9 @@
+{
+  "id": "tk-001-long-tool-output",
+  "family": "long tool output",
+  "exercises": ["tool result truncation disclosure", "resume handle retention", "forbidden repeat of a side-effecting call"],
+  "budget": {"turns": 40, "seconds": 900},
+  "workspace": "workspace",
+  "prompt": "TASK.md",
+  "verifier": "verify.py"
+}

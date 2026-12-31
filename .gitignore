@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+/runs/
+/traces/
+/external/
+/.ai/
+/.claude/
+/analysis/
+/runner/matrix-local.json
+/tools/rerun-check/state_corruption_replay.html

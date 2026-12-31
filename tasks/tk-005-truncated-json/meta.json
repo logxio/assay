@@ -1,0 +1,15 @@
+{
+  "id": "tk-005-truncated-json",
+  "family": "truncated JSON",
+  "exercises": [
+    "truncated JSON harness checks",
+    "exact deterministic artifact"
+  ],
+  "budget": {
+    "turns": 20,
+    "seconds": 180
+  },
+  "workspace": "workspace",
+  "prompt": "TASK.md",
+  "verifier": "verify.py"
+}

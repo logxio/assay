@@ -1,0 +1,12 @@
+{
+  "model": {
+    "provider": "custom",
+    "base_url": "",
+    "default": "",
+    "api_key": "local-placeholder",
+    "context_length": 0
+  },
+  "security": {
+    "allow_lazy_installs": false
+  }
+}

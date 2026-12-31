@@ -1,0 +1,10 @@
+{
+ "model": {
+  "model_name": "openai/<model id>",
+  "model_kwargs": {
+   "api_key": "local",
+   "timeout": 3600,
+   "max_tokens": 8192
+  }
+ }
+}

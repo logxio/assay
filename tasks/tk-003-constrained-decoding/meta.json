@@ -1,0 +1,15 @@
+{
+  "id": "tk-003-constrained-decoding",
+  "family": "constrained decoding",
+  "exercises": [
+    "constrained decoding harness checks",
+    "exact deterministic artifact"
+  ],
+  "budget": {
+    "turns": 20,
+    "seconds": 180
+  },
+  "workspace": "workspace",
+  "prompt": "TASK.md",
+  "verifier": "verify.py"
+}

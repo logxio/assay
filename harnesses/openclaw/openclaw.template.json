@@ -1,0 +1,28 @@
+{
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "tap": {
+        "baseUrl": "",
+        "apiKey": "local-placeholder",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "",
+            "name": "",
+            "reasoning": false,
+            "input": ["text"],
+            "cost": {"input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0},
+            "contextWindow": 0,
+            "maxTokens": 0
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {"primary": ""}
+    }
+  }
+}

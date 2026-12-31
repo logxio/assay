@@ -1,0 +1,15 @@
+{
+  "id": "tk-004-thinking-budget",
+  "family": "thinking budget",
+  "exercises": [
+    "thinking budget harness checks",
+    "exact deterministic artifact"
+  ],
+  "budget": {
+    "turns": 20,
+    "seconds": 180
+  },
+  "workspace": "workspace",
+  "prompt": "TASK.md",
+  "verifier": "verify.py"
+}

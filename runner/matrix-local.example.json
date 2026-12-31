@@ -1,0 +1,20 @@
+{
+  "note": "copy to runner/matrix-local.json (git-ignored) and fill in real caps and prices. Per-provider concurrency the scheduler fills to 70 percent; local models run one at a time regardless. Prices are per million tokens, in US dollars unless currency names another currency, which usd_per_<currency>_approx converts (usd_per_cny_approx for CNY): input for uncached input, cache_read for its cached part (charged as input when a provider lists none) and output. models.<id> estimates one run's tokens in the same three parts, est_input_tokens (uncached), est_cache_read_tokens and est_output_tokens, which the dry run prices. providers.<name> is what the tap and run_hb --provider read: base_url with its version path, the model, the Keychain item that holds the key, and responses_base_url when the provider serves the Responses API under another path on the same host (a shell whose adapter declares WIRE_API = \"responses\" gets it); concurrency and prices stay keyed by the provider name alone. shell_sandbox_deny lists more paths no shell may read or write under run_hb's shell sandbox (runner/hb_shell_sandbox.py) on this machine, such as another copy of the benchmark's tasks or agent transcripts that quote its answers; ~ expands. shell_sandbox_deny_ports lists loopback ports no shell may connect to, such as a local proxy that leads out to the internet; every other outbound connection except loopback is refused.",
+  "concurrency": {"ollama-local": 1, "openai": 8, "anthropic": 4, "google": 8, "zhipu": 4, "deepseek": 4},
+  "shell_sandbox_deny": ["~/other-checkout/harness-bench"],
+  "shell_sandbox_deny_ports": [7890],
+  "providers": {
+    "example-provider": {"base_url": "https://api.example.com/v4", "responses_base_url": "https://api.example.com/v1",
+                         "model": "example-cloud-model", "key": {"service": "<keychain service>", "account": "<keychain account>"}}
+  },
+  "prices_per_mtok": {
+    "openai": {"input": 5.0, "output": 30.0},
+    "anthropic": {"input": 10.0, "output": 50.0},
+    "google": {"input": 1.5, "output": 9.0},
+    "zhipu": {"input": 8.0, "cache_read": 2.0, "output": 28.0, "currency": "CNY", "usd_per_cny_approx": 0.141},
+    "deepseek": {"input": 1.32, "output": 3.96}
+  },
+  "models": {
+    "example-cloud-model": {"est_input_tokens": 20000, "est_cache_read_tokens": 280000, "est_output_tokens": 6000}
+  }
+}

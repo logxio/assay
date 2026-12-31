@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "assay: where an agent harness breaks first on a small local model"
+authors:
+  - family-names: Su
+    given-names: Yan
+type: software
+repository-code: "https://github.com/logxio/assay"
+license: MIT
+year: 2026

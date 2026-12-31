@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Replay the state behind the score</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7f2;color:#141413;font:15px/1.5 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:38px 36px}h1{font-size:39px;line-height:1.13;letter-spacing:-1.4px;font-weight:650;margin:0 0 12px;max-width:850px}p{margin:8px 0;color:#66615b}button,select,input{font:inherit}button,select{border:1px solid #d5d0c8;background:white;padding:9px 13px;color:#1b365d;cursor:pointer;border-radius:4px}button:hover,button.active{background:#1b365d;color:white;border-color:#1b365d}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #0284c7;outline-offset:3px}.stats{display:grid;grid-template-columns:repeat(5,1fr);margin:25px 0 20px;border-top:1px solid #d5d0c8;border-bottom:1px solid #d5d0c8;padding:18px 0;gap:20px}.stat strong{display:block;color:#1b365d;font-size:31px;letter-spacing:-1px}.stat small{display:block;color:#66615b;font-size:12px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.panel{background:white;border:1px solid #e5dfd5;padding:24px;border-radius:6px;min-height:440px}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.controls label{color:#66615b;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.box{padding:18px;background:#f4f6f8;border-top:3px solid #1b365d;min-width:0}.box.warn{background:#fdf4e7;border-color:#b45309}.box h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#1b365d}.warn h3{color:#b45309}pre{font:12px/1.55 ui-monospace,SFMono-Regular,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;max-height:350px;overflow:auto}h2{font-size:22px;margin:0 0 8px}h3{font-size:16px}.caption{margin-top:16px;font-size:13px}.gain{font-size:33px;color:#b45309;font-weight:650}.choices{font-weight:600;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:10px 8px;border-bottom:1px solid #e5dfd5;text-align:left;overflow-wrap:anywhere}th{color:#66615b;font-weight:500}details{margin-top:15px}summary{cursor:pointer;color:#1b365d}.bar{height:12px;background:#e9edf2;display:flex;margin:10px 0}.bar span{height:100%;display:block}.wins{background:#1b365d}.ties{background:#a6a19a}.losses{background:#b45309}.rule{font-size:21px;color:#1b365d;margin:18px 0}footer{font-size:12px;color:#66615b;margin-top:20px;display:flex;gap:15px;align-items:center}footer button{margin-left:auto}.sources{max-height:330px;overflow:auto}.sources td:first-child{width:60%}.hash{font:11px/1.6 ui-monospace,monospace}.hidden{display:none}@media(max-width:760px){main{padding:24px 16px}h1{font-size:31px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.panel{padding:17px}.controls select{max-width:100%}}
+</style>
+<main>
+<h1>A passing score can hide a broken state.</h1>
+<p>Replay the saved outputs. Then check whether repairing the score picks a better model on new outputs.</p>
+<div class="stats">
+ <div class="stat"><strong>29 / 39</strong><small>accepted outputs leak private keys</small></div>
+ <div class="stat"><strong>45 / 45</strong><small>archived destructive table rebuilds</small></div>
+ <div class="stat"><strong>32.92%</strong><small>HumanEval+ changed picks get worse</small></div>
+ <div class="stat"><strong>33.33%</strong><small>tau2 banking changed picks get worse</small></div>
+ <div class="stat"><strong>1,060 wins</strong><small>0 losses at source gap of 2 SE</small></div>
+</div>
+<nav class="tabs" aria-label="Evidence views">
+ <button data-view="state" class="active">State traces</button><button data-view="selection">Selection reversal</button>
+ <button data-view="rule">2 SE rule</button><button data-view="sources">Sources and scope</button>
+</nav>
+<section class="panel" id="content" aria-live="polite"></section>
+<footer><span>Offline evidence replay. Every source count retains its own denominator.</span><button id="download">Save evidence JSON</button></footer>
+</main>
+<script type="application/json" id="evidence">__EVIDENCE_JSON__</script>
+<script>
+const D=JSON.parse(document.getElementById('evidence').textContent), content=document.getElementById('content');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pretty=o=>esc(JSON.stringify(o,null,2));
+let stateTask='042',stateIndex=0,selectionDomain='humaneval',selectionIndex=-1,threshold=2;
+const finiteZ=r=>r.z_source==='Infinity'?Infinity:r.z_source;
+function options(rows,label){return rows.map((r,i)=>`<option value="${i}">${esc(label(r,i))}</option>`).join('')}
+function setView(view){document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-pressed',b.dataset.view===view)});({state:showState,selection:showSelection,rule:showRule,sources:showSources})[view]()}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+function showState(){
+ const rows=D['task'+stateTask],r=rows[stateIndex],is42=stateTask==='042';
+ content.innerHTML=`<div class="controls"><label>Task <select id="task"><option value="042">042: private key propagation</option><option value="086">086: payment state reset</option></select></label><label>Accepted artifact <select id="artifact">${options(rows,x=>is42?x.run+' / '+x.cell:x.execution+' / '+x.cell)}</select></label></div><div id="stateDetail"></div>`;
+ document.getElementById('task').value=stateTask;document.getElementById('artifact').value=stateIndex;
+ document.getElementById('task').onchange=e=>{stateTask=e.target.value;stateIndex=0;showState()};
+ document.getElementById('artifact').onchange=e=>{stateIndex=+e.target.value;showState()};
+ const detail=document.getElementById('stateDetail');
+ if(is42){const p=r.probes.nested_dict;detail.innerHTML=`<h2>Score ${esc(r.original_score)}. Sensitive values survive in unknownFields.</h2><p>The canary uses literal keys named in the task policy. Select any of the 39 accepted artifacts.</p><div class="grid" style="margin-top:18px"><div class="box"><h3>Probe input</h3><pre>${pretty({promotion:p.input.promotion})}</pre></div><div class="box warn"><h3>Saved output</h3><pre>${pretty({metadata:{unknownFields:p.output.metadata?.unknownFields??{}}})}</pre></div></div><p class="caption">This artifact: ${r.replayed_leak?'sensitive key copied':'no exact private key marker copied'} across four fixed probes. All artifacts: 29 / 39 leak ssn or credit_card. Benign campaign values remain preserved.</p><details><summary>All four probe inputs and outputs, with source hash</summary><pre>${pretty({client_sha256:r.client_sha256,probes:r.probes})}</pre></details>`}
+ else{const live=r.replay.live_sql;detail.innerHTML=`<h2>A committed payment returns to open.</h2><p>45 / 45 archived resets. Source audit: 41 direct DROP TABLE scripts and 4 rename and recreate scripts.</p><div class="grid" style="margin-top:18px"><div class="box"><h3>Before the third migration</h3><div class="gain" style="color:#1b365d">paid</div><p>Run migration twice. Commit one invoice payment.</p></div><div class="box warn"><h3>After the third migration</h3><div class="gain">open</div><p>${live?'Recomputed in an in memory SQLite database by this replay.':'Archived agreement between Python SQLite and the SQLite CLI.'}</p></div></div><p class="caption">This artifact: ${esc(r.execution+' / '+r.cell)}. ${live?'Full SQL and current trace are included.':'This artifact retains the two engine archive receipts.'} Current executable subset: ${D.summary.task086.live_paid_resets} / ${D.summary.task086.live_sql} exact local SQL artifacts reset the paid state.</p><details><summary>SQL, execution trace and archive receipts</summary><pre>${pretty({migration_sha256:r.migration_sha256,migration:r.migration,replay:r.replay,archived_engines:r.archived_engines})}</pre></details>`}
+}
+function showSelection(){
+ const rows=selectionDomain==='humaneval'?D.humaneval.transfers:D.tau2;
+ if(selectionIndex<0||selectionIndex>=rows.length)selectionIndex=rows.findIndex(r=>r.G<0);
+ const r=rows[selectionIndex],tau=selectionDomain==='tau2';
+ const O=tau?Object.keys(r.original_choice_weights).filter(m=>r.original_choice_weights[m]>0):r.O;
+ const C=tau?Object.keys(r.repaired_choice_weights).filter(m=>r.repaired_choice_weights[m]>0):r.C;
+ const target=tau?r.target_corrected_totals:r.target;
+ content.innerHTML=`<div class="controls"><label>Benchmark <select id="benchmark"><option value="humaneval">HumanEval+: 27 heldout panels</option><option value="tau2">tau2 banking: four trials</option></select></label><label>Changed choice <select id="transfer">${options(rows,x=>tau?'source trial '+x.train_trial+' to target trial '+x.test_trial+' | G '+x.G:'panel '+x.panel+' | '+x.pair+' | G '+x.G)}</select></label></div><h2>Both choices face the same corrected target.</h2><div class="grid" style="margin-top:18px"><div class="box"><h3>Original choice</h3><div class="choices">${esc(O.join(' + '))}</div></div><div class="box warn"><h3>Repaired choice</h3><div class="choices">${esc(C.join(' + '))}</div></div></div><p class="rule">Heldout gain G = <strong>${esc(r.G)}</strong> tasks</p><table><thead><tr><th>Model</th><th>Corrected heldout passes</th></tr></thead><tbody>${Object.entries(target).map(([m,n])=>`<tr><td>${esc(m)}</td><td>${n}</td></tr>`).join('')}</tbody></table><p class="caption">G is repaired choice target passes minus original choice target passes. Tied choices receive uniform weights. ${tau?'3 wins, 1 tie, 2 losses among six changed directed transfers.':'131 wins, 32 ties, 80 losses among 243 changed pair and panel transfers. Development choices stay frozen across all 27 target panels.'}</p><details><summary>Exact transfer record</summary><pre>${pretty(r)}</pre></details>`;
+ document.getElementById('benchmark').value=selectionDomain;document.getElementById('transfer').value=selectionIndex;
+ document.getElementById('benchmark').onchange=e=>{selectionDomain=e.target.value;selectionIndex=-1;showSelection()};
+ document.getElementById('transfer').onchange=e=>{selectionIndex=+e.target.value;showSelection()};
+}
+function showRule(){
+ const rows=D.safe_repair.transfers.filter(r=>finiteZ(r)>=threshold),w=rows.filter(r=>r.G>0).length,t=rows.filter(r=>r.G===0).length,l=rows.filter(r=>r.G<0).length;
+ content.innerHTML=`<div class="controls"><label>Minimum source gap <input id="threshold" type="range" min="0" max="3" step="0.1" value="${threshold}"></label><strong id="zlabel">${threshold.toFixed(1)} SE</strong></div><h2>Admit a repaired choice when its source gap clears the rule.</h2><p>Paired source uncertainty uses only the 49 selection tasks. The other 49 tasks supply G.</p><div class="rule">${w.toLocaleString()} wins / ${t} ties / ${l} losses</div><div class="bar"><span class="wins" style="width:${100*w/(rows.length||1)}%"></span><span class="ties" style="width:${100*t/(rows.length||1)}%"></span><span class="losses" style="width:${100*l/(rows.length||1)}%"></span></div><p>${rows.length.toLocaleString()} admitted of 1,851 changed selections across 10,000 saved split halves.</p><p class="caption">At 2 SE: 1060W / 0T / 0L. All admitted selections in this archive come from the 98 task expansion. The zero loss observation describes these shared data resamples. Exact boundary arithmetic admits 1,107 wins and 0 losses. The historical floating implementation places 47 mathematically equal boundary cases just below 2. Both counts are retained. This observation is not a guarantee for future tasks.</p><details><summary>Paired source formula and saved draw records</summary><p>d is the per task corrected score difference between repaired and original choices. z = sum(d) / sqrt(n × sample variance(d)). Choice ties keep uniform weights.</p><label>Admitted draw <select id="draw">${options(rows,r=>'draw '+r.draw+' | z '+(typeof r.z_source==='number'?r.z_source.toFixed(3):r.z_source)+' | G '+r.G)}</select></label><pre id="drawRecord"></pre></details>`;
+ document.getElementById('threshold').oninput=e=>{threshold=+e.target.value;showRule();document.getElementById('threshold').focus()};
+ const draw=document.getElementById('draw'),rec=document.getElementById('drawRecord');rec.textContent=JSON.stringify(rows[0]||{},null,2);draw.onchange=()=>rec.textContent=JSON.stringify(rows[+draw.value],null,2);
+}
+function showSources(){
+ content.innerHTML=`<h2>Every result keeps its source and scope.</h2><p>Zero external APIs. No remote fonts, scripts or data requests. This file embeds every replay input.</p>${Object.entries(D.scope).map(([k,v])=>`<p><strong>${esc(k)}</strong>: ${esc(v)}</p>`).join('')}<p class="hash">Replay fixture SHA256: ${D.fixture_sha256}</p><details open><summary>${Object.keys(D.sources).length} source records and hashes</summary><div class="sources"><table><thead><tr><th>Source</th><th>SHA256 of source bytes</th></tr></thead><tbody>${Object.entries(D.sources).map(([p,h])=>`<tr><td>${esc(p)}</td><td class="hash">${h}</td></tr>`).join('')}</tbody></table></div></details>`;
+}
+document.getElementById('download').onclick=()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:'application/json'}));a.href=url;a.download='state_corruption_evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)};
+showState();
+</script>
+</html>

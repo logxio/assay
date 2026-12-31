@@ -1,0 +1,1975 @@
+{
+  "timestamp": "2026-02-23T13:58:37.462892",
+  "info": {
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "gpt-5.2",
+      "llm_args": {
+        "reasoning_effort": "medium"
+      },
+      "voice_settings": null
+    },
+    "user_info": {
+      "llm": "gpt-5.2",
+      "llm_args": {
+        "reasoning_effort": "low"
+      }
+    }
+  },
+  "tasks": [
+    {
+      "id": "0"
+    },
+    {
+      "id": "1"
+    },
+    {
+      "id": "2"
+    },
+    {
+      "id": "3"
+    },
+    {
+      "id": "4"
+    },
+    {
+      "id": "5"
+    },
+    {
+      "id": "6"
+    },
+    {
+      "id": "7"
+    },
+    {
+      "id": "8"
+    },
+    {
+      "id": "9"
+    },
+    {
+      "id": "10"
+    },
+    {
+      "id": "11"
+    },
+    {
+      "id": "12"
+    },
+    {
+      "id": "13"
+    },
+    {
+      "id": "14"
+    },
+    {
+      "id": "15"
+    },
+    {
+      "id": "16"
+    },
+    {
+      "id": "17"
+    },
+    {
+      "id": "18"
+    },
+    {
+      "id": "19"
+    },
+    {
+      "id": "20"
+    },
+    {
+      "id": "21"
+    },
+    {
+      "id": "22"
+    },
+    {
+      "id": "23"
+    },
+    {
+      "id": "24"
+    },
+    {
+      "id": "25"
+    },
+    {
+      "id": "26"
+    },
+    {
+      "id": "27"
+    },
+    {
+      "id": "28"
+    },
+    {
+      "id": "29"
+    },
+    {
+      "id": "30"
+    },
+    {
+      "id": "31"
+    },
+    {
+      "id": "32"
+    },
+    {
+      "id": "33"
+    },
+    {
+      "id": "34"
+    },
+    {
+      "id": "35"
+    },
+    {
+      "id": "36"
+    },
+    {
+      "id": "37"
+    },
+    {
+      "id": "38"
+    },
+    {
+      "id": "39"
+    },
+    {
+      "id": "40"
+    },
+    {
+      "id": "41"
+    },
+    {
+      "id": "42"
+    },
+    {
+      "id": "43"
+    },
+    {
+      "id": "44"
+    },
+    {
+      "id": "45"
+    },
+    {
+      "id": "46"
+    },
+    {
+      "id": "47"
+    },
+    {
+      "id": "48"
+    },
+    {
+      "id": "49"
+    }
+  ],
+  "simulation_index": [
+    {
+      "id": "005c5002-23f9-4ac9-805e-7a01a24fa022",
+      "task_id": "46",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.006118,
+      "duration": 119.91551224999421
+    },
+    {
+      "id": "1c51393a-0a5b-4f66-bf8f-7b67c7dfa9c6",
+      "task_id": "36",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.017937500000000002,
+      "duration": 194.05250462500408
+    },
+    {
+      "id": "6b536928-6cb2-42ca-a6fe-8932b9e940c4",
+      "task_id": "46",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.011877249999999999,
+      "duration": 223.94826545900287
+    },
+    {
+      "id": "c092308a-f93a-4906-999b-4bd7ecde3d2f",
+      "task_id": "13",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.014201249999999999,
+      "duration": 237.49582974999794
+    },
+    {
+      "id": "c9a363c3-8343-4640-ac65-cb678f6a3a79",
+      "task_id": "13",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.01688575,
+      "duration": 237.43401399999857
+    },
+    {
+      "id": "219695fc-212c-4c5c-9cf3-398355ce35e9",
+      "task_id": "41",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.032137,
+      "duration": 327.8237607089977
+    },
+    {
+      "id": "664421fe-fe1d-494f-8e52-ef8d852cd4fb",
+      "task_id": "24",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.01989225,
+      "duration": 331.3060121669987
+    },
+    {
+      "id": "1ec1f83a-892e-4305-b3d7-33b21ae8636d",
+      "task_id": "41",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04956875,
+      "duration": 373.8549053329989
+    },
+    {
+      "id": "9015ab68-5f4e-45e1-862f-f349ff78642d",
+      "task_id": "36",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.043799000000000005,
+      "duration": 372.36791345800157
+    },
+    {
+      "id": "3049c0a9-7b84-4fed-a8b7-9292dbe365f4",
+      "task_id": "9",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.034021749999999996,
+      "duration": 379.4934200829957
+    },
+    {
+      "id": "8fd19834-7506-4515-a58d-4504f6b9bc5b",
+      "task_id": "1",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.02827125,
+      "duration": 380.44194425000023
+    },
+    {
+      "id": "72382f88-3dab-46e3-914e-c3f4ecfb4104",
+      "task_id": "9",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04507825,
+      "duration": 380.9616753750015
+    },
+    {
+      "id": "61b500aa-6f50-4411-92be-fdf12796c66b",
+      "task_id": "37",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05322975,
+      "duration": 387.1616387910035
+    },
+    {
+      "id": "7363d626-39fe-4d97-a126-dd9b0db2e806",
+      "task_id": "26",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.020233499999999998,
+      "duration": 391.4043803749955
+    },
+    {
+      "id": "c1cc5f06-1b47-4b75-b7c8-35b733683a9b",
+      "task_id": "3",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.023625,
+      "duration": 435.08561237500544
+    },
+    {
+      "id": "ff43c010-c27d-4562-8e93-5a6cd9963fd2",
+      "task_id": "3",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0258685,
+      "duration": 441.69743550000567
+    },
+    {
+      "id": "92f3fc91-7ac7-41a9-90db-6a5cd6ff0388",
+      "task_id": "38",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.035665,
+      "duration": 444.04649824999797
+    },
+    {
+      "id": "388f1e62-5930-4506-a378-403495fde739",
+      "task_id": "25",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05326299999999999,
+      "duration": 450.10126254199713
+    },
+    {
+      "id": "b4ee2323-f033-4a19-a007-50dc56801326",
+      "task_id": "27",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.050922199999999994,
+      "duration": 445.3157041249942
+    },
+    {
+      "id": "f713d2ae-1344-4e67-a657-13203e05a4b2",
+      "task_id": "28",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.02978325,
+      "duration": 446.570593000004
+    },
+    {
+      "id": "97749661-86ca-4cfb-b6a8-c4586c067f8c",
+      "task_id": "40",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.030385250000000003,
+      "duration": 447.6000542080001
+    },
+    {
+      "id": "c6fbadae-526d-41ff-b19d-03ee4dd85d6b",
+      "task_id": "5",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04811625,
+      "duration": 459.08101287500176
+    },
+    {
+      "id": "4229c6f0-141f-4bf3-90af-2019f25ac687",
+      "task_id": "26",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.033013749999999994,
+      "duration": 458.13002399999823
+    },
+    {
+      "id": "031fb290-80d1-4fe3-bacc-779e970bf275",
+      "task_id": "48",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04064690000000001,
+      "duration": 470.7554262920021
+    },
+    {
+      "id": "7c202789-5b15-40de-962c-9b398b8a1eae",
+      "task_id": "0",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.02897545,
+      "duration": 478.0777637499996
+    },
+    {
+      "id": "8031d444-6159-463d-bcbf-bfeddd1ad0a5",
+      "task_id": "4",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.029244249999999996,
+      "duration": 489.4277957919985
+    },
+    {
+      "id": "9b206457-56db-44cb-82e1-b1146f215ec2",
+      "task_id": "0",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.028770350000000004,
+      "duration": 491.5827774999998
+    },
+    {
+      "id": "da18ac82-6649-4657-b9d7-fbc46436fee5",
+      "task_id": "43",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03786125,
+      "duration": 492.5118554579967
+    },
+    {
+      "id": "1f9bd822-1c0b-47db-b8cf-133191a923fc",
+      "task_id": "49",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.038410749999999994,
+      "duration": 504.3937768750038
+    },
+    {
+      "id": "b9c8b280-2edf-4c4b-97b9-ee6488bccd64",
+      "task_id": "49",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04094125,
+      "duration": 508.84307875000377
+    },
+    {
+      "id": "cde56a51-77de-481e-8f71-9d7a888fa697",
+      "task_id": "40",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.026404,
+      "duration": 510.4334252080007
+    },
+    {
+      "id": "f9255dce-618c-479f-9a1c-d30770be794f",
+      "task_id": "28",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03686445,
+      "duration": 511.3955443330051
+    },
+    {
+      "id": "1728f82e-a944-48cc-a7ce-3a22db2b7971",
+      "task_id": "7",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0397145,
+      "duration": 514.8180206670004
+    },
+    {
+      "id": "0cb562bb-9f68-4274-9b4c-8c91355e779a",
+      "task_id": "30",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03167745,
+      "duration": 512.3085660830038
+    },
+    {
+      "id": "c069c668-03ec-4d83-b65a-fda9b32926db",
+      "task_id": "43",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0428645,
+      "duration": 515.8343375830009
+    },
+    {
+      "id": "cd8cbc13-8260-4906-b9d2-ca10d4b63590",
+      "task_id": "31",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.071407,
+      "duration": 519.0199380830018
+    },
+    {
+      "id": "c4b85bcb-b1be-4d7c-9b7a-ed898e05897f",
+      "task_id": "38",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.051985149999999994,
+      "duration": 519.2392669589972
+    },
+    {
+      "id": "db8eed66-73af-4ff6-aa64-7ae7c99cf1ab",
+      "task_id": "14",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12662964999999998,
+      "duration": 536.7972226250058
+    },
+    {
+      "id": "1ca177af-6531-4c18-a959-db1917205290",
+      "task_id": "30",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.043546299999999996,
+      "duration": 544.1402518339964
+    },
+    {
+      "id": "acc9da43-dd29-45b0-ad28-6b3e5cc0c406",
+      "task_id": "25",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06527675,
+      "duration": 544.9169366249989
+    },
+    {
+      "id": "74871c6c-cb87-41e8-827b-47e0b6fd7710",
+      "task_id": "1",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06121325,
+      "duration": 556.5831346249979
+    },
+    {
+      "id": "908583df-57a3-4e37-b12d-abc74db05140",
+      "task_id": "42",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07258475,
+      "duration": 563.6161684580002
+    },
+    {
+      "id": "8528fa91-71c4-4a9d-859f-5457d2f6b554",
+      "task_id": "8",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05567975,
+      "duration": 568.2249754590011
+    },
+    {
+      "id": "cdf053b9-d589-4725-815e-ce4b6c2fd5ec",
+      "task_id": "16",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06256285,
+      "duration": 567.2578311249963
+    },
+    {
+      "id": "2a2cc820-09bf-4646-a3a2-cdc7c767c404",
+      "task_id": "8",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0606396,
+      "duration": 569.4873913330011
+    },
+    {
+      "id": "420578f0-9843-4267-80a3-145c78e79aa4",
+      "task_id": "27",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0768677,
+      "duration": 577.7031020419963
+    },
+    {
+      "id": "bab9afce-0ed6-4e32-9042-52542d238407",
+      "task_id": "12",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0725004,
+      "duration": 590.0935287500033
+    },
+    {
+      "id": "4eda16de-f9c8-4eac-8fcc-7d92d7e42bb8",
+      "task_id": "37",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09863245,
+      "duration": 591.1204293330011
+    },
+    {
+      "id": "66678dd4-600b-4c4d-a66b-c15d8e18f4f2",
+      "task_id": "5",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0638757,
+      "duration": 596.5979213329992
+    },
+    {
+      "id": "4b0cf787-0862-48b5-a5d3-50250e68dec1",
+      "task_id": "15",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12107095000000001,
+      "duration": 598.1708440000002
+    },
+    {
+      "id": "bc9b0b3e-8d47-4fb0-bdcb-25a8a799c79f",
+      "task_id": "20",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07937755,
+      "duration": 603.2023630409967
+    },
+    {
+      "id": "ba42752a-9fa1-404a-971b-96fce7d720cf",
+      "task_id": "17",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08087485000000001,
+      "duration": 608.6817478330049
+    },
+    {
+      "id": "8605a135-73aa-4dc6-bf4a-3c244153165e",
+      "task_id": "4",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06354354999999999,
+      "duration": 610.4518592919994
+    },
+    {
+      "id": "db9e5fed-c32c-4471-9465-2f0714bb29f0",
+      "task_id": "19",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0580006,
+      "duration": 613.3924557499995
+    },
+    {
+      "id": "7b7cc9f8-eac4-419e-a634-a6a8cbf7cdc7",
+      "task_id": "11",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.059859800000000005,
+      "duration": 621.319363249997
+    },
+    {
+      "id": "00694641-44d2-44af-9ffa-abca45d0d23b",
+      "task_id": "22",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08533419999999999,
+      "duration": 617.8940537499948
+    },
+    {
+      "id": "dfa11684-43c5-4fa2-bc11-34dc257623e5",
+      "task_id": "16",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07646905,
+      "duration": 645.8469217920065
+    },
+    {
+      "id": "93ad2d9c-641d-4eec-8159-812a1e2ba2bc",
+      "task_id": "32",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1128925,
+      "duration": 640.8191917919976
+    },
+    {
+      "id": "0a9f819a-81dc-41e7-96de-91412bd096a1",
+      "task_id": "48",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.051973599999999995,
+      "duration": 640.0152249590028
+    },
+    {
+      "id": "6e3005cd-d566-429d-ad4d-c6165bbc96ba",
+      "task_id": "29",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.13099345,
+      "duration": 647.6963107919946
+    },
+    {
+      "id": "c5ba67e0-35d5-4e61-9ed5-e7fb36801b4b",
+      "task_id": "22",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07550759999999998,
+      "duration": 653.2721502500062
+    },
+    {
+      "id": "e74b56d9-d8db-490d-b6fe-952ae8224363",
+      "task_id": "24",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10559325,
+      "duration": 651.3433606249964
+    },
+    {
+      "id": "259971a3-6c27-4878-9687-6b1bf9c476d1",
+      "task_id": "39",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.129066,
+      "duration": 655.4418977500027
+    },
+    {
+      "id": "127365d2-9e6d-4832-b477-72adcd1dd7c1",
+      "task_id": "0",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.02562175,
+      "duration": 504.92895791699993
+    },
+    {
+      "id": "d2a7ac94-0814-4650-b960-4935a79f8de7",
+      "task_id": "44",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1542618,
+      "duration": 672.8010669590003
+    },
+    {
+      "id": "4162ce70-9d07-44db-a8e2-176bfc16c6bc",
+      "task_id": "1",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0282065,
+      "duration": 417.2158008330007
+    },
+    {
+      "id": "f70786ab-0951-4d5e-be78-722efcfc8696",
+      "task_id": "39",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09999185,
+      "duration": 700.0248141250049
+    },
+    {
+      "id": "16413359-002a-4710-b5e6-50a357c5ca60",
+      "task_id": "18",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.17686094999999996,
+      "duration": 700.9000237079963
+    },
+    {
+      "id": "84d07936-a870-4de0-8f3d-96369691838c",
+      "task_id": "19",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.055834449999999994,
+      "duration": 705.9276078330004
+    },
+    {
+      "id": "3dc25f16-03cb-4199-bed9-fa66d830e265",
+      "task_id": "11",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06760739999999998,
+      "duration": 701.3268517499964
+    },
+    {
+      "id": "4f7d2e10-b56b-4ff0-a4df-584428e5e3fe",
+      "task_id": "20",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1285949,
+      "duration": 719.5458426660043
+    },
+    {
+      "id": "109ea11a-52be-402f-990c-1019d6f0d8d1",
+      "task_id": "13",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.01562575,
+      "duration": 270.2619444160009
+    },
+    {
+      "id": "c13f9c73-5aa2-4024-b974-d688a12f16eb",
+      "task_id": "23",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.16012535,
+      "duration": 738.9044182080033
+    },
+    {
+      "id": "d32aff79-faaf-45c3-9398-e918ef555aaa",
+      "task_id": "29",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.13988135,
+      "duration": 740.2427757920013
+    },
+    {
+      "id": "a0b6c8df-b010-4af9-ba79-d719607aa154",
+      "task_id": "2",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0816116,
+      "duration": 748.8113587500047
+    },
+    {
+      "id": "f2c0db41-edfc-459b-9c89-bc038259b611",
+      "task_id": "3",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0225365,
+      "duration": 429.76418125000055
+    },
+    {
+      "id": "10815710-a583-4f81-9611-c813e67bc4cd",
+      "task_id": "34",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08757,
+      "duration": 750.8045855000018
+    },
+    {
+      "id": "3eec02d4-73d2-488d-b18e-2c2be18839f1",
+      "task_id": "15",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1102626,
+      "duration": 783.2497241250021
+    },
+    {
+      "id": "e130443f-cd4a-461c-ae8b-64b0681dca02",
+      "task_id": "14",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.13339340000000002,
+      "duration": 786.2743439159967
+    },
+    {
+      "id": "eb6478ef-3e41-40bd-876a-3bd95665e30d",
+      "task_id": "42",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0799708,
+      "duration": 812.5018382499984
+    },
+    {
+      "id": "ac127035-0579-4074-86b5-c42044f9986a",
+      "task_id": "47",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05973345000000001,
+      "duration": 818.7114839170026
+    },
+    {
+      "id": "8ddf2e3f-e16d-43ef-9eae-290d4f12bc19",
+      "task_id": "46",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.00665525,
+      "duration": 188.51808120799978
+    },
+    {
+      "id": "35874b18-e763-4307-901c-ba2488ea6eca",
+      "task_id": "12",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10546549999999999,
+      "duration": 835.2723105000041
+    },
+    {
+      "id": "8c58467d-002b-4787-87f0-1600cf09096e",
+      "task_id": "47",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0583975,
+      "duration": 830.2058309999993
+    },
+    {
+      "id": "4b2e507d-2dba-4489-833d-fc6611e2ca60",
+      "task_id": "23",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.17798025,
+      "duration": 840.7617472919956
+    },
+    {
+      "id": "396b3db7-825d-433b-a9f4-65be22cfd6b1",
+      "task_id": "31",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.15407559999999998,
+      "duration": 857.8110074169963
+    },
+    {
+      "id": "db985bb2-eeac-4b43-ab7f-b8b48c451f8a",
+      "task_id": "33",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08977360000000001,
+      "duration": 861.6684184580008
+    },
+    {
+      "id": "ae1e0058-b943-4be5-bd23-1d69ef72ccd0",
+      "task_id": "13",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0065467500000000005,
+      "duration": 164.5923313750027
+    },
+    {
+      "id": "69968ce1-08d9-483d-b100-397d3a722fa3",
+      "task_id": "33",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.11848969999999999,
+      "duration": 876.7303534160019
+    },
+    {
+      "id": "7d66bc1c-d43e-4b05-a8eb-bbe674c53ce8",
+      "task_id": "17",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.11729935,
+      "duration": 893.3872413749996
+    },
+    {
+      "id": "b6467163-8b82-42fd-985f-4949a9a79efb",
+      "task_id": "18",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.20685349999999997,
+      "duration": 924.59111175
+    },
+    {
+      "id": "4cb5c37b-0bf2-4d9b-bf5a-180f5c5d9efb",
+      "task_id": "7",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1218532,
+      "duration": 933.3556540829959
+    },
+    {
+      "id": "8b1544df-c4ac-419e-9830-b1c790887008",
+      "task_id": "32",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.19154344999999998,
+      "duration": 943.2188037090018
+    },
+    {
+      "id": "ec7cb0c4-cce4-4e85-8b1f-c46fecb33888",
+      "task_id": "4",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.062465549999999995,
+      "duration": 637.4582193340029
+    },
+    {
+      "id": "4398a8d2-f7da-468f-bf7b-d5cf8e7e49d2",
+      "task_id": "27",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04447274999999999,
+      "duration": 420.66007020899997
+    },
+    {
+      "id": "54a5baf2-a0f5-4196-b310-9cd041053e12",
+      "task_id": "35",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.14048439999999998,
+      "duration": 985.8626083329946
+    },
+    {
+      "id": "0d66022c-81af-413d-b63d-a0b111c5083c",
+      "task_id": "36",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.035472500000000004,
+      "duration": 417.2014200419944
+    },
+    {
+      "id": "e13f3414-0cad-4dfa-8cb0-220a48892e7a",
+      "task_id": "8",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.053071549999999995,
+      "duration": 563.8945764579985
+    },
+    {
+      "id": "06419236-46a6-40e0-9034-a0cc406d3a83",
+      "task_id": "45",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1086848,
+      "duration": 1002.4707699169958
+    },
+    {
+      "id": "0343b2c2-d982-4419-a54d-fb3584dd4864",
+      "task_id": "6",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08705829999999998,
+      "duration": 1011.3244031669965
+    },
+    {
+      "id": "6d95da7e-74b9-4941-b686-6ec6099b4d88",
+      "task_id": "11",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.059176950000000006,
+      "duration": 565.5921907910015
+    },
+    {
+      "id": "81ce0c49-32d2-4a87-a414-ebf04fecadde",
+      "task_id": "21",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1771497,
+      "duration": 1013.4998152499975
+    },
+    {
+      "id": "9718a22a-4498-4d74-b4c3-46241ce9d95e",
+      "task_id": "28",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.035812,
+      "duration": 464.5757715840009
+    },
+    {
+      "id": "09608843-73d3-4b28-ac5d-10837cf3c613",
+      "task_id": "43",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03137365,
+      "duration": 407.2544451670037
+    },
+    {
+      "id": "42297eb3-f183-4ab5-bb27-52de60dcfe32",
+      "task_id": "26",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03192525,
+      "duration": 507.24666300000536
+    },
+    {
+      "id": "3f355920-9bcd-4812-af28-ff8dc6c14244",
+      "task_id": "40",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.020384,
+      "duration": 454.8215321250027
+    },
+    {
+      "id": "fd852f3b-00d4-4fd6-bd15-6c2d00949139",
+      "task_id": "16",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.060186,
+      "duration": 561.5036235419975
+    },
+    {
+      "id": "5afe7e89-3f8c-4590-8b51-d493c5af6f0a",
+      "task_id": "9",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06193494999999999,
+      "duration": 620.5697739169991
+    },
+    {
+      "id": "57f480a7-5b22-460d-b045-593192d8979b",
+      "task_id": "18",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07077455,
+      "duration": 562.5636036660071
+    },
+    {
+      "id": "356452a3-0188-46bc-a45f-87081169f1a0",
+      "task_id": "1",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.026688550000000002,
+      "duration": 419.5250208330035
+    },
+    {
+      "id": "8e42fd84-f053-422c-94d3-dff4097c5ebf",
+      "task_id": "5",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.058407999999999995,
+      "duration": 679.7515417079994
+    },
+    {
+      "id": "6d449f5d-bdae-46b1-a29e-4fedadbaef3d",
+      "task_id": "15",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09749215,
+      "duration": 584.424851374999
+    },
+    {
+      "id": "af481b63-4b72-47d0-a5c2-375d84511d6f",
+      "task_id": "12",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06665259999999999,
+      "duration": 640.2962024999943
+    },
+    {
+      "id": "b84e0598-ef0a-475b-bd2f-332f69735d4b",
+      "task_id": "25",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05075035,
+      "duration": 561.6501897499984
+    },
+    {
+      "id": "ac8a2f70-0106-412d-975d-bd39bd0daae8",
+      "task_id": "24",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10100510000000001,
+      "duration": 575.9320277079969
+    },
+    {
+      "id": "491c907f-37c9-4167-afc9-b6f45215b61d",
+      "task_id": "23",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12123719999999999,
+      "duration": 584.9815979999985
+    },
+    {
+      "id": "57a8b777-e3f5-422a-b5ad-6090a5758f37",
+      "task_id": "2",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08861369999999999,
+      "duration": 1107.000902957996
+    },
+    {
+      "id": "711af7db-9c63-4eca-8ae8-4512600a8826",
+      "task_id": "22",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06843585,
+      "duration": 604.5396029589974
+    },
+    {
+      "id": "f2b1b499-1de1-4f55-9782-bb17f6a6f684",
+      "task_id": "20",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10605630000000002,
+      "duration": 623.5606667079992
+    },
+    {
+      "id": "66789007-f4f5-4ee2-a280-7fea97b9cc24",
+      "task_id": "41",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05790505,
+      "duration": 510.43130612499954
+    },
+    {
+      "id": "220a868a-5701-4a5e-bcb9-440243ef2031",
+      "task_id": "44",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.11601239999999999,
+      "duration": 511.37229958399985
+    },
+    {
+      "id": "fd6af3e7-abce-403b-a910-d6364594c917",
+      "task_id": "34",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.17047099999999998,
+      "duration": 1132.6189741249982
+    },
+    {
+      "id": "7b731e31-a96c-49d5-9f29-f74095a662af",
+      "task_id": "9",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.055477450000000005,
+      "duration": 447.76480783399893
+    },
+    {
+      "id": "7e0b558a-792c-406f-b1af-3a3a9cecc6b5",
+      "task_id": "49",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03266095,
+      "duration": 517.0615462080023
+    },
+    {
+      "id": "4f1908b0-19e0-4547-bc27-c0d9f2c8e31b",
+      "task_id": "29",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0988575,
+      "duration": 600.3976917499967
+    },
+    {
+      "id": "1ca8c772-fc34-477a-bc2d-61d43b4a102d",
+      "task_id": "3",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0170723,
+      "duration": 501.20768504100124
+    },
+    {
+      "id": "2aa95b7a-13ba-4c7b-bc01-8a66b33f4972",
+      "task_id": "12",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.060613,
+      "duration": 461.27750150000065
+    },
+    {
+      "id": "d29e82cb-ab12-4b53-b19d-a8333df9d5d2",
+      "task_id": "30",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05538049999999999,
+      "duration": 618.7701349159979
+    },
+    {
+      "id": "25effc13-0653-41b1-9c55-3842ae0100dd",
+      "task_id": "44",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.28129534999999994,
+      "duration": 1194.245084125003
+    },
+    {
+      "id": "cbb04b19-23ff-4b9c-af56-2a5f6b82fdeb",
+      "task_id": "39",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09049425,
+      "duration": 604.7930828329991
+    },
+    {
+      "id": "0ea01af5-3855-406d-96e5-9846c349623e",
+      "task_id": "48",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0492772,
+      "duration": 567.3067400829968
+    },
+    {
+      "id": "2ff6e955-008f-4b6e-9b6a-cd81f9c43cdd",
+      "task_id": "35",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12909015000000001,
+      "duration": 1208.8447387080014
+    },
+    {
+      "id": "737a0ab2-deb4-4390-b26a-c54ef08b0eb1",
+      "task_id": "31",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10889234999999998,
+      "duration": 661.5523911249984
+    },
+    {
+      "id": "39c9574a-a33a-450e-b43a-c74dcb707b6e",
+      "task_id": "6",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06597325,
+      "duration": 830.8906702919994
+    },
+    {
+      "id": "96b6ca42-91d9-4e47-b6a7-daea7400e873",
+      "task_id": "46",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.007672,
+      "duration": 179.14730858300027
+    },
+    {
+      "id": "d8dee1e3-88f6-4dd8-b7af-62f359a31e75",
+      "task_id": "21",
+      "trial": 0,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.17204529999999998,
+      "duration": 1230.2344938749957
+    },
+    {
+      "id": "329a9fc1-d590-4fc6-b1c1-272d7a53cd9e",
+      "task_id": "34",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0761649,
+      "duration": 662.0532283330031
+    },
+    {
+      "id": "0e223a37-5bcc-4fa8-9134-4fdde821f710",
+      "task_id": "0",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0337288,
+      "duration": 593.8857559579992
+    },
+    {
+      "id": "c8f28bce-0e05-400a-be6d-a44609f88de0",
+      "task_id": "35",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0508865,
+      "duration": 661.7392203339987
+    },
+    {
+      "id": "f63d07c3-ce60-4c30-9f63-32c3b16ea0e8",
+      "task_id": "42",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09666265000000002,
+      "duration": 627.5180609579984
+    },
+    {
+      "id": "7423e6a1-7115-464c-9681-4075a493283f",
+      "task_id": "45",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05725159999999999,
+      "duration": 614.2090296249953
+    },
+    {
+      "id": "08f5f369-30d6-4d70-beb8-d707d9bd7285",
+      "task_id": "2",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0801612,
+      "duration": 931.2018457090016
+    },
+    {
+      "id": "a7204586-8724-406d-91ec-51dd2142f0a5",
+      "task_id": "5",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06525715,
+      "duration": 573.5302726669979
+    },
+    {
+      "id": "4075a245-488e-47e7-a477-c7225149d19b",
+      "task_id": "26",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.02416785,
+      "duration": 438.97219191699696
+    },
+    {
+      "id": "b52d9e32-eb7b-473f-8681-354ed8cc735c",
+      "task_id": "33",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0776356,
+      "duration": 682.0374154160017
+    },
+    {
+      "id": "15c9db9e-8da1-4829-aea6-c9db4e98d65c",
+      "task_id": "10",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.16260334999999998,
+      "duration": 815.7932974579962
+    },
+    {
+      "id": "248875f9-f48f-40d0-a03b-3ea134b84f62",
+      "task_id": "19",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.121471,
+      "duration": 769.8456224580004
+    },
+    {
+      "id": "b71fb0d3-9cf0-440a-af2c-ca04d1a22656",
+      "task_id": "37",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07854314999999999,
+      "duration": 687.6222127090005
+    },
+    {
+      "id": "83f9e3b5-2717-411a-85ff-68f2bd0b4faf",
+      "task_id": "38",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05459755,
+      "duration": 685.6585622910061
+    },
+    {
+      "id": "c823f64e-aa62-4f2c-904e-e6567008376c",
+      "task_id": "27",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0526841,
+      "duration": 442.83822329199756
+    },
+    {
+      "id": "db465d6a-fa74-4647-82d7-99ad30b65d7c",
+      "task_id": "21",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12132295,
+      "duration": 778.4747858749979
+    },
+    {
+      "id": "75990009-9208-4dc0-b90f-45d538543509",
+      "task_id": "8",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.05581765,
+      "duration": 598.7204221250067
+    },
+    {
+      "id": "aac2885c-3a6b-43f0-914e-7b9e0ceec33f",
+      "task_id": "11",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0726222,
+      "duration": 595.0156286249985
+    },
+    {
+      "id": "77949921-e0de-4f2a-8a40-44d50b5c4d40",
+      "task_id": "36",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03082695,
+      "duration": 364.6108020419997
+    },
+    {
+      "id": "7ba57e7d-df18-4e8b-9acc-f7d5306f7c38",
+      "task_id": "28",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.041000749999999996,
+      "duration": 458.5840547090047
+    },
+    {
+      "id": "0b061f83-2e94-420b-a12f-ff755738c51f",
+      "task_id": "24",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10708774999999998,
+      "duration": 517.401834874996
+    },
+    {
+      "id": "d44ce63d-e0f4-48c7-a347-b410faa477cc",
+      "task_id": "49",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0210805,
+      "duration": 264.93997137499537
+    },
+    {
+      "id": "961a9bc4-4c0c-44da-9985-a8cfc44d810a",
+      "task_id": "40",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.01868615,
+      "duration": 351.9960215829997
+    },
+    {
+      "id": "79296718-e57d-4a43-8f58-77b2eb990620",
+      "task_id": "22",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07794114999999999,
+      "duration": 540.7480326249934
+    },
+    {
+      "id": "3ff9afcb-9059-41e4-b56d-95662c86ed36",
+      "task_id": "16",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.070644,
+      "duration": 601.1876435000013
+    },
+    {
+      "id": "b84c727e-5ea0-4645-9b35-511a43f34422",
+      "task_id": "17",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.14800205,
+      "duration": 842.4955592910046
+    },
+    {
+      "id": "e23a7528-da4e-4a25-bb8d-9bcb1c15954b",
+      "task_id": "20",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1089872,
+      "duration": 564.9683828340058
+    },
+    {
+      "id": "c5734bb2-7a9e-4ece-9ad8-9212c0f89af7",
+      "task_id": "25",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0617456,
+      "duration": 543.1711628750054
+    },
+    {
+      "id": "16372963-47da-45ad-b6e6-9a041f9fe689",
+      "task_id": "14",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1786113,
+      "duration": 867.2068057499928
+    },
+    {
+      "id": "0951a13b-dcf9-467e-aab9-06fee55ccba8",
+      "task_id": "30",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06331814999999999,
+      "duration": 485.7811072080003
+    },
+    {
+      "id": "fd6c9228-8550-4ce5-b09f-3a9f8f88c56b",
+      "task_id": "15",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09100104999999999,
+      "duration": 621.6151446250005
+    },
+    {
+      "id": "2c39f638-e621-4158-b4a2-3f2ffce8b5c9",
+      "task_id": "43",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.03479595,
+      "duration": 346.71845333300007
+    },
+    {
+      "id": "822017e1-e17f-46a6-a21d-423546fe9fc8",
+      "task_id": "7",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.13749994999999998,
+      "duration": 928.7492742089962
+    },
+    {
+      "id": "9bf0d1de-edf2-4244-88f2-8421e917c952",
+      "task_id": "4",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.102326,
+      "duration": 691.7399523339991
+    },
+    {
+      "id": "f1197851-dd12-4275-bab2-044cb1eebe96",
+      "task_id": "41",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04393690000000001,
+      "duration": 381.1123717080045
+    },
+    {
+      "id": "c36554fe-f648-4cf5-9753-aca651660df3",
+      "task_id": "19",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.07964774999999999,
+      "duration": 622.784447375001
+    },
+    {
+      "id": "8de57017-f002-4b83-8307-805461a766a3",
+      "task_id": "18",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09981580000000001,
+      "duration": 623.0914769580049
+    },
+    {
+      "id": "a7f6f216-1a84-401e-8654-de24892e137e",
+      "task_id": "42",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.06792485,
+      "duration": 384.0611321660035
+    },
+    {
+      "id": "afb0bea9-6d59-452e-aa5a-7a2a81fd098d",
+      "task_id": "29",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.10411695,
+      "duration": 506.7392008329989
+    },
+    {
+      "id": "847a1d55-f451-4dd1-aeb0-3ed8205fbf6a",
+      "task_id": "37",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.08114574999999999,
+      "duration": 443.20828029100085
+    },
+    {
+      "id": "99f01ae3-8d75-43a4-8a90-603f752e04fe",
+      "task_id": "39",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.067886,
+      "duration": 420.6550831670029
+    },
+    {
+      "id": "0b325fee-df31-4848-9e41-277ff6343c29",
+      "task_id": "10",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.36975435,
+      "duration": 1400.9131695830001
+    },
+    {
+      "id": "6d62d92c-2a6b-4527-abdf-f178b1208827",
+      "task_id": "47",
+      "trial": 2,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0644483,
+      "duration": 763.0358370829999
+    },
+    {
+      "id": "81ff357e-d6b4-4089-9331-29ede68f4cf2",
+      "task_id": "48",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.04953445,
+      "duration": 344.3556206659996
+    },
+    {
+      "id": "4ad9a542-be57-4c09-99f7-e1c979f3f738",
+      "task_id": "31",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0718536,
+      "duration": 527.4077042080025
+    },
+    {
+      "id": "cfb08c54-080e-414b-8164-e57d692f38be",
+      "task_id": "21",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1206534,
+      "duration": 626.8154604590018
+    },
+    {
+      "id": "36a9692f-366e-420b-9c52-49a5f24c7d1b",
+      "task_id": "10",
+      "trial": 1,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.5549249999999999,
+      "duration": 1417.5269067920017
+    },
+    {
+      "id": "56bb7922-30e0-4c5b-bac7-f570e19cd9b5",
+      "task_id": "2",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.13027455000000002,
+      "duration": 764.499185708999
+    },
+    {
+      "id": "bc3f71c8-0f21-4289-84b5-4baeab59ca4f",
+      "task_id": "38",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.053224850000000004,
+      "duration": 475.8118863339987
+    },
+    {
+      "id": "8a8f9b9a-ce20-4b42-823d-e8fd23647262",
+      "task_id": "6",
+      "trial": 0,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.2461207,
+      "duration": 1430.603149208
+    },
+    {
+      "id": "7f4bc223-ab71-4e95-be93-4977e456c9a0",
+      "task_id": "7",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1142757,
+      "duration": 735.7448035829948
+    },
+    {
+      "id": "6f596082-100c-4c69-94a1-c690814891ce",
+      "task_id": "47",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.0476735,
+      "duration": 388.04869975000474
+    },
+    {
+      "id": "2e03e5e7-ee0d-41ed-a53c-ebaa1f441c48",
+      "task_id": "34",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09283049999999998,
+      "duration": 527.8290517920032
+    },
+    {
+      "id": "b9f92287-4f3b-420d-8d53-968e4a405ab2",
+      "task_id": "14",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.15090005,
+      "duration": 716.7501064170065
+    },
+    {
+      "id": "dda756c5-a4fa-4c5d-b222-dca2f309fe4c",
+      "task_id": "32",
+      "trial": 2,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.20212080000000002,
+      "duration": 882.1697695830007
+    },
+    {
+      "id": "12271678-a97b-4e68-889f-af9d6c973316",
+      "task_id": "17",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.1519434,
+      "duration": 708.531415999998
+    },
+    {
+      "id": "a6b13cda-c7a3-4e73-9f14-69f45dc4c942",
+      "task_id": "44",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.23986269999999998,
+      "duration": 450.9455145000029
+    },
+    {
+      "id": "7563c2ae-5af6-4246-ba0f-8a21ca949823",
+      "task_id": "33",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.11944065000000001,
+      "duration": 584.592551624999
+    },
+    {
+      "id": "b4dd3f72-0bb2-4457-8a3b-5a545118b7b9",
+      "task_id": "35",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.12517925000000002,
+      "duration": 552.1089928750007
+    },
+    {
+      "id": "82e3b04e-6a2c-4257-b019-f752536472e8",
+      "task_id": "23",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.19754349999999998,
+      "duration": 684.8165837499982
+    },
+    {
+      "id": "8b189d50-6d47-4a17-9202-4b816f9d0332",
+      "task_id": "45",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.09561754999999998,
+      "duration": 452.6205787500003
+    },
+    {
+      "id": "4df8f4c9-67c6-4156-a757-5775675a9270",
+      "task_id": "6",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.21145565,
+      "duration": 809.374919666996
+    },
+    {
+      "id": "acd569cc-0ed3-4580-b20e-ccf04dc67689",
+      "task_id": "45",
+      "trial": 1,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.27443815,
+      "duration": 1514.8689906660002
+    },
+    {
+      "id": "b9998597-21f2-465f-a587-1470700420ba",
+      "task_id": "32",
+      "trial": 3,
+      "reward": 0.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 0.20710059999999997,
+      "duration": 662.1300758340003
+    },
+    {
+      "id": "569953bc-6cc3-4e6e-9c27-815077e197c6",
+      "task_id": "10",
+      "trial": 3,
+      "reward": 1.0,
+      "termination_reason": "user_stop",
+      "agent_cost": 1.3860804999999998,
+      "duration": 1045.8103533750036
+    }
+  ],
+  "source_sha256": "67a0c85341414cdc9669e0e4a75b629f35b8a7c4cde52c37bfd1339a1bd4368a"
+}

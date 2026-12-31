@@ -1,0 +1,15 @@
+# Codex CLI config.toml for a run behind the tap. harnesses/codex/adapter.py fills in the placeholders and
+# Harness-Bench's codex adapter copies the result into the run's fresh CODEX_HOME.
+# API-key mode: the provider reads its key from the environment variable named in env_key; a ChatGPT login is
+# refused even if one were present.
+model = $model
+model_provider = "tap"
+model_context_window = $context_window
+forced_login_method = "api"
+$overrides
+[model_providers.tap]
+name = "tap"
+base_url = $base_url
+env_key = "TAP_API_KEY"
+wire_api = "responses"
+$provider_timers
